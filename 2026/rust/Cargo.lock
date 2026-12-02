@@ -120,6 +120,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day_02"
+version = "0.1.0"
+dependencies = [
+ "aoc_common",
+]
+
+[[package]]
 name = "heck"
 version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
