@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = ["day_*"]
+
+[workspace.dependencies]
+anyhow = { version = "1.0.105" }
+thiserror = { version = "2.0.21" }
+aoc_common = { path = "../../common/rust" }
