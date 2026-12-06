@@ -1,8 +1,6 @@
-use core::fmt;
-use std::collections::{HashMap, HashSet};
+use std::collections::HashSet;
 
 use aoc_common::{Part, read_args};
-use itertools::Itertools;
 
 #[derive(Debug, Clone, Copy, PartialEq)]
 enum GridCell {
