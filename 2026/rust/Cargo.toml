@@ -4,4 +4,6 @@ members = ["day_*"]
 
 [workspace.dependencies]
 itertools = { version = "0.15.0" }
+rxgraph = { version = "0.21.0" }
+anyhow = { version = "1.0.105" }
 aoc_common = { path = "../../common/rust" }
